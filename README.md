@@ -92,17 +92,9 @@ python3 HTTP-Proxy-TCP-Bridge/tcp_bridge.py
 
 ```
 
-
-
----
-
 ## 🧠 Core Engineering & Network Concepts Covered
 
 * **Layer 4 Socket Programming:** Standard API lifecycle (`socket`, `bind`, `listen`, `accept`, `connect`, `send`/`recv`).
 * **I/O Multiplexing & Non-blocking I/O:** Handled via Python's `select` and POSIX threading models.
 * **Stateful Protocol Design:** Custom framing of messages, end-of-file markers (`EOF`), and end-of-command markers (`EOC`).
 * **Concurrent Server Architecture:** Multithreaded request dispatching to maintain persistent, non-blocking network streams.
-
-```
-
-```
