@@ -1,6 +1,6 @@
 # TCP-Socket-Applications
 
-A collection of high-performance, multithreaded network programming applications developed using raw TCP sockets and low-level networking APIs in C++ and Python. 
+A collection of multithreaded network programming applications developed using raw TCP sockets and low-level networking APIs in C++ and Python. 
 
 > 🎓 **Academic Project:** These applications were developed as mini-projects for the **Computer Networks** course during my university studies to demonstrate practical understanding of network layers, socket programming, and protocol design.
 
@@ -66,7 +66,7 @@ g++ -std=c++11 Multi-Client-C2-RAT/client.cpp -o client
 
 ## 🌐 Project 2: HTTP Proxy & TCP Bridge (Python)
 
-A collection of lightweight network layer utilities written in Python using low-level `socket` and `select` modules to route, forward, and proxy network traffic.
+A collection of network layer utilities written in Python using low-level `socket` and `select` modules to route, forward, and proxy network traffic.
 
 ### 1. HTTP Forward Proxy (`http_proxy.py`)
 
@@ -83,7 +83,7 @@ python3 HTTP-Proxy-TCP-Bridge/http_proxy.py
 
 ### 2. TCP Bridge / Tunnel (`tcp_bridge.py`)
 
-A low-latency port-forwarding bridge that creates a bi-directional stream-tunnel between two distinct socket endpoints. Any raw byte sequence received on a specified local port is instantly pumped into a remote IP and destination port.
+A port-forwarding bridge that creates a bi-directional stream-tunnel between two distinct socket endpoints. Any raw byte sequence received on a specified local port is instantly pumped into a remote IP and destination port.
 
 * **I/O Multiplexing:** Uses the POSIX `select.select()` system call to monitor active socket descriptors simultaneously without polling overhead.
 * **Usage:**
