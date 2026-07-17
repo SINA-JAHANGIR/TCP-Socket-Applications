@@ -79,8 +79,6 @@ python3 HTTP-Proxy-TCP-Bridge/http_proxy.py
 
 ```
 
-
-
 ### 2. TCP Bridge / Tunnel (`tcp_bridge.py`)
 
 A port-forwarding bridge that creates a bi-directional stream-tunnel between two distinct socket endpoints. Any raw byte sequence received on a specified local port is instantly pumped into a remote IP and destination port.
@@ -91,6 +89,8 @@ A port-forwarding bridge that creates a bi-directional stream-tunnel between two
 python3 HTTP-Proxy-TCP-Bridge/tcp_bridge.py
 
 ```
+
+---
 
 ## 🧠 Core Engineering & Network Concepts Covered
 
